@@ -166,7 +166,7 @@ After deploying, fill in the actual URLs here:
 
 ## Going real (later)
 If/when you get clearance, the full step-by-step runbook is in
-**[GOING_LIVE.md](GOING_LIVE.md)** — what to add, where, and how to make the live
+**[Next-steps.md](next-steps.md)** — what to add, where, and how to make the live
 flow work. In short, implement a provider in
 [backend/src/provider.js](backend/src/provider.js) that:
 1. POSTs to `<aggregator>/kyc/aadhaar/okyc/otp` → returns their `reference_id`
